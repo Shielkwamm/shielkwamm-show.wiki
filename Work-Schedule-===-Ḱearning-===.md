@@ -4,7 +4,7 @@
 
 [canWoo1](https://github.com/VulcanJS/Vulcan)
 
-[++了了 >> ✔️](https://material-ui.com/)
+[✔️: echo "++了了 | wall](https://material-ui.com/)
 
 [ma ble-ma ness](https://www.youtube.com/watch?v=HxAYJdLXgZo&list=RDHxAYJdLXgZo&start_radio=1)
 
