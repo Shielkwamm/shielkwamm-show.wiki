@@ -1,6 +1,4 @@
-# === Ḱearning ===
-
-Below is a list of stuff to learn.
+#### Below is a list of stuff to learn.
 
 [dÖcuments ✔️](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
