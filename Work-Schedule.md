@@ -9,3 +9,9 @@ Below is a list of stuff to learn.
 [sensai](https://material-ui.com/)
 
 [marble madness](https://www.youtube.com/watch?v=HxAYJdLXgZo&list=RDHxAYJdLXgZo&start_radio=1)
+
+[running lean](https://www.amazon.com/Running-Lean-Iterate-Plan-Works/dp/1449305172)
+
+[agile](https://en.wikipedia.org/wiki/Agile_software_development)
+
+[graphql](https://graphql.org/)
