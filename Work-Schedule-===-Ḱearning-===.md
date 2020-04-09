@@ -10,6 +10,6 @@
 
 [🚓Rúnning Leán](https://www.amazon.com/Running-Lean-Iterate-Plan-Works/dp/1449305172)
 
-[āāgile](https://en.wikipedia.org/wiki/Agile_software_development)
+[āāgilé](https://en.wikipedia.org/wiki/Agile_software_development)
 
 [Lord Nikon](https://graphql.org/)
