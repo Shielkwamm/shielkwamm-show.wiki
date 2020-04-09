@@ -1,4 +1,5 @@
 
+[learning](https://github.com/Shielkwamm/shielkwamm/wiki/===-%E1%B8%B0earn%C3%AFng-===)
 [current transferring documents](https://pastebin.com/u/ZorkGame)
 
 ```
