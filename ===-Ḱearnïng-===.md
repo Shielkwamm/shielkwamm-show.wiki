@@ -12,4 +12,4 @@
 
 [āāgilé](https://en.wikipedia.org/wiki/Agile_software_development)
 
-[Lord Nikon](https://graphql.org/)
+[Lord Nikon - choose your own adventure](https://graphql.org/)
