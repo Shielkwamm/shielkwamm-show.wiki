@@ -4,7 +4,7 @@ Below is a list of stuff to learn.
 
 [dÖcuments](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
 
-[wvulcan](https://github.com/VulcanJS/Vulcan)
+[wulcan](https://github.com/VulcanJS/Vulcan)
 
 [++了了](https://material-ui.com/)
 
@@ -14,4 +14,4 @@ Below is a list of stuff to learn.
 
 [āāgile](https://en.wikipedia.org/wiki/Agile_software_development)
 
-[graphKewl ^^](https://graphql.org/)
+[Lord Nikon](https://graphql.org/)
