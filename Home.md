@@ -30,6 +30,8 @@ slack @ shielkwamm
 
 https://atmospherejs.com/shielkwamm
 
+https://www.npmjs.com/~shielkwamm
+
 ****
 need to make dapp https://ethereum.org/
 
