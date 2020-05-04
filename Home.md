@@ -24,6 +24,10 @@ https://www.pinterest.com/shielkwamm/
 
 https://www.pinterest.com/sh.kwamm/
 
+https://spectrum.chat/shielkwamm
+
+slack @ shielkwamm
+
 ****
 need to make dapp https://ethereum.org/
 
