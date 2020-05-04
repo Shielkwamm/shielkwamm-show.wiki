@@ -14,3 +14,6 @@ https://www.twitch.tv/shielkwamm
 https://github.com/orgs/Shielkwamm/projects/3
 
 https://www.youtube.com/channel/UCkz2qWJugfzJQ63YkhrlLUQ
+
+****
+need to make dapp https://ethereum.org/
