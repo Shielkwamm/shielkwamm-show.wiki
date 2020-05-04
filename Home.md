@@ -28,6 +28,8 @@ https://spectrum.chat/shielkwamm
 
 slack @ shielkwamm
 
+https://atmospherejs.com/shielkwamm
+
 ****
 need to make dapp https://ethereum.org/
 
