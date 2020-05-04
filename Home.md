@@ -12,3 +12,5 @@ https://www.twitch.tv/shielkwamm
 @https://twitter.com/ielkwamm
 
 https://github.com/orgs/Shielkwamm/projects/3
+
+https://www.youtube.com/channel/UCkz2qWJugfzJQ63YkhrlLUQ
