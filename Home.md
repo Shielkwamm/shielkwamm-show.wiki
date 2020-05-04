@@ -2,6 +2,7 @@
 
 https://www.instagram.com/shielkwamm/
 sh.kwamm [at] Gmail [dot] com
+shielkwamm [at] Gmail [dot] com
 
 https://twitter.com/shielkwamm
 
@@ -14,6 +15,9 @@ https://www.twitch.tv/shielkwamm
 https://github.com/orgs/Shielkwamm/projects/3
 
 https://www.youtube.com/channel/UCkz2qWJugfzJQ63YkhrlLUQ
+
+https://www.pinterest.com/shielkwamm/
+https://www.pinterest.com/sh.kwamm/
 
 ****
 need to make dapp https://ethereum.org/
