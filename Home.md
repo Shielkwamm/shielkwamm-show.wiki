@@ -34,6 +34,8 @@ https://www.npmjs.com/~shielkwamm
 
 https://medium.com/@shielkwamm
 
+https://www.reddit.com/r/shielkwamm
+
 ****
 need to make dapp https://ethereum.org/
 
