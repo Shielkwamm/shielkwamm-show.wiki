@@ -32,6 +32,8 @@ https://atmospherejs.com/shielkwamm
 
 https://www.npmjs.com/~shielkwamm
 
+https://medium.com/@shielkwamm
+
 ****
 need to make dapp https://ethereum.org/
 
